@@ -1,0 +1,16 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Mon premier serveur Node.js",
+  "main": "student.js",
+  "scripts": {
+    "start": "node student.js"
+  },
+  "keywords": [],
+  "author": "Oubellouche Romaissae",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
